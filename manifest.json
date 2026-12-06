@@ -1,0 +1,27 @@
+{
+  "slug": "stripe-smart-tax-compliance-optimizer",
+  "name": "Stripe Smart Tax Compliance Optimizer",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • Tax Compliance",
+  "pitch_summary": "Automate tax compliance with real-time calculations and validations, reducing audit risks by 30% and ensuring accurate tax reporting across multiple jurisdictions.",
+  "price_display": "$149/mo",
+  "actions": [
+    "validate_cpf_cnpj",
+    "calculate_tax_liability",
+    "generate_tax_report"
+  ],
+  "sample_payload": {
+    "cpf": "12345678909",
+    "cnpj": "12345678000195",
+    "transaction_amount": 1000,
+    "currency": "BRL",
+    "tax_rate": 0.18,
+    "is_audited": true
+  },
+  "scopes": [
+    "read_write_payments",
+    "read_write_customers",
+    "read_write_tax"
+  ],
+  "payment_url": "https://buy.stripe.com/8x2fZj7c5cWuc0sfQD9N10B"
+}
